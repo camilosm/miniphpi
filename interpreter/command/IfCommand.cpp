@@ -1,4 +1,4 @@
-#include "IfCommand.h"
+#include "interpreter/command/IfCommand.h"
 
 IfCommand::IfCommand(int line, BoolExpr* cond, Command* thenCmds):
     Command(line), m_cond(cond), m_thenCmds(thenCmds){

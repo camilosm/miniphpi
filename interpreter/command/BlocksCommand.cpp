@@ -1,4 +1,4 @@
-#include "BlocksCommand.h"
+#include "interpreter/command/BlocksCommand.h"
 
 BlocksCommand::BlocksCommand(int line):Command(line){
 }

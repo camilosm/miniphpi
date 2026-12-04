@@ -1,7 +1,5 @@
-#ifndef BOOL_EXPR_H
-#define BOOL_EXPR_H
-
-#include "Expr.h"
+#ifndef MINIPHPI_BOOL_EXPR_H
+#define MINIPHPI_BOOL_EXPR_H
 
 class BoolExpr{
     public:
@@ -17,4 +15,4 @@ class BoolExpr{
 
 };
 
-#endif
+#endif // MINIPHPI_BOOL_EXPR_H

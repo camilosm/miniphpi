@@ -1,10 +1,11 @@
-#ifndef VAR_VAR_EXPR_H
-#define VAR_VAR_EXPR_H
+#ifndef MINIPHPI_VAR_VAR_EXPR_H
+#define MINIPHPI_VAR_VAR_EXPR_H
 
-#include "SetExpr.h"
-#include "../util/Memory.h"
-#include "../util/Interruption.h"
+#include <string>
 
+#include "interpreter/expr/Expr.h"
+#include "interpreter/expr/SetExpr.h"
+#include "interpreter/value/Type.h"
 
 class VarVarExpr: public SetExpr{
     public:
@@ -20,4 +21,4 @@ class VarVarExpr: public SetExpr{
 
 };
 
-#endif
+#endif // MINIPHPI_VAR_VAR_EXPR_H

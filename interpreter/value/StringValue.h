@@ -1,9 +1,9 @@
-#ifndef STRING_VALUE_H
-#define STRING_VALUE_H
+#ifndef MINIPHPI_STRING_VALUE_H
+#define MINIPHPI_STRING_VALUE_H
 
 #include <string>
 
-#include "Value.h"
+#include "interpreter/value/Value.h"
 
 class StringValue : public Value<std::string> {
     public:
@@ -15,4 +15,4 @@ class StringValue : public Value<std::string> {
         std::string m_value;
 };
 
-#endif
+#endif // MINIPHPI_STRING_VALUE_H

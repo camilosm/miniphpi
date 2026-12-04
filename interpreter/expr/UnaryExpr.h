@@ -1,10 +1,8 @@
-#ifndef UNARY_EXPR_H
-#define UNARY_EXPR_H
+#ifndef MINIPHPI_UNARY_EXPR_H
+#define MINIPHPI_UNARY_EXPR_H
 
-#include "SetExpr.h"
-#include "../value/IntegerValue.h"
-#include "../value/StringValue.h"
-#include "../util/Interruption.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/value/Type.h"
 
 class UnaryExpr: public Expr{
     public:
@@ -22,4 +20,4 @@ class UnaryExpr: public Expr{
         UnaryOp m_op;
 };
 
-#endif
+#endif // MINIPHPI_UNARY_EXPR_H

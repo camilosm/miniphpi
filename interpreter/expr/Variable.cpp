@@ -1,4 +1,6 @@
-#include "Variable.h"
+#include "interpreter/expr/Variable.h"
+
+#include "interpreter/util/Memory.h"
 
 Variable::Variable(int line, const std::string& name)
     :SetExpr(line), m_name(name){

@@ -1,27 +1,20 @@
-#ifndef SYNTATIC_ANALYSIS_H
-#define SYNTATIC_ANALYSIS_H
+#ifndef MINIPHPI_SYNTATIC_ANALYSIS_H
+#define MINIPHPI_SYNTATIC_ANALYSIS_H
 
-#include "../lexical/LexicalAnalysis.h"
-#include "../interpreter/expr/AccessExpr.h"
-#include "../interpreter/expr/ArrayExpr.h"
-#include "../interpreter/expr/BinaryExpr.h"
-#include "../interpreter/expr/CompositeBoolExpr.h"
-#include "../interpreter/expr/ConstExpr.h"
-#include "../interpreter/expr/NotBoolExpr.h"
-#include "../interpreter/expr/ReadExpr.h"
-#include "../interpreter/expr/SingleBoolExpr.h"
-#include "../interpreter/expr/UnaryExpr.h"
-#include "../interpreter/expr/Variable.h"
-#include "../interpreter/expr/VarVarExpr.h"
-#include "../interpreter/value/IntegerValue.h"
-#include "../interpreter/value/StringValue.h"
-#include "../interpreter/command/AssignCommand.h"
-#include "../interpreter/command/BlocksCommand.h"
-#include "../interpreter/command/Command.h"
-#include "../interpreter/command/EchoCommand.h"
-#include "../interpreter/command/ForeachCommand.h"
-#include "../interpreter/command/IfCommand.h"
-#include "../interpreter/command/WhileCommand.h"
+#include "interpreter/command/AssignCommand.h"
+#include "interpreter/command/BlocksCommand.h"
+#include "interpreter/command/Command.h"
+#include "interpreter/command/EchoCommand.h"
+#include "interpreter/command/ForeachCommand.h"
+#include "interpreter/command/IfCommand.h"
+#include "interpreter/command/WhileCommand.h"
+#include "interpreter/expr/BoolExpr.h"
+#include "interpreter/expr/ConstExpr.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/expr/Variable.h"
+#include "lexical/Lexeme.h"
+#include "lexical/LexicalAnalysis.h"
+#include "lexical/TokenType.h"
 
 class SyntaticAnalysis {
     public:
@@ -59,4 +52,4 @@ class SyntaticAnalysis {
         Variable* procVar();
 };
 
-#endif
+#endif // MINIPHPI_SYNTATIC_ANALYSIS_H

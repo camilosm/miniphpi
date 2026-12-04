@@ -1,4 +1,13 @@
-#include "ForeachCommand.h"
+#include "interpreter/command/ForeachCommand.h"
+
+#include <map>
+#include <string>
+
+#include "interpreter/expr/SetExpr.h"
+#include "interpreter/util/Interruption.h"
+#include "interpreter/value/ArrayValue.h"
+#include "interpreter/value/StringValue.h"
+#include "interpreter/value/Type.h"
 
 ForeachCommand::ForeachCommand(int line, Expr* expr, Command* cmds, Variable* key, Variable* value):
     Command(line), m_expr(expr), m_cmds(cmds), m_key(key), m_value(value){
@@ -14,10 +23,11 @@ void ForeachCommand::execute(){
     if(!m_key->writable() || (m_value && !m_value->writable()))
         Interruption::semantical(line());
 
-    if(m_expr->expr()->type() != Type::ArrayType)
+    Type* value = m_expr->expr();
+    if(value->type() != Type::ArrayType)
         Interruption::semantical(line());
 
-    ArrayValue* av = (ArrayValue*) m_expr->expr();
+    ArrayValue* av = (ArrayValue*) value;
     std::map<std::string,Type*> map = av->value();
     StringValue* sv;
     for(auto it:map){

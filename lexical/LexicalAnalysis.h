@@ -1,8 +1,10 @@
-#ifndef LEXICAL_ANALYSIS_H
-#define LEXICAL_ANALYSIS_H
+#ifndef MINIPHPI_LEXICAL_ANALYSIS_H
+#define MINIPHPI_LEXICAL_ANALYSIS_H
 
-#include "Lexeme.h"
-#include "SymbolTable.h"
+#include <cstdio>
+
+#include "lexical/Lexeme.h"
+#include "lexical/SymbolTable.h"
 
 class LexicalAnalysis {
     public:
@@ -18,4 +20,4 @@ class LexicalAnalysis {
         SymbolTable m_symbol_table;
 };
 
-#endif
+#endif // MINIPHPI_LEXICAL_ANALYSIS_H

@@ -1,6 +1,11 @@
-#include "SingleBoolExpr.h"
+#include "interpreter/expr/SingleBoolExpr.h"
 
 #include <string>
+
+#include "interpreter/util/Interruption.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
+#include "interpreter/value/Type.h"
 
 SingleBoolExpr::SingleBoolExpr(int line, Expr* left, RelOp op, Expr* right):
     BoolExpr(line), m_left(left), m_op(op), m_right(right){

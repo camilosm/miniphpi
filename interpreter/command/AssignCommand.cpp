@@ -1,4 +1,13 @@
-#include "AssignCommand.h"
+#include "interpreter/command/AssignCommand.h"
+
+#include <cstdlib>
+#include <string>
+
+#include "interpreter/expr/SetExpr.h"
+#include "interpreter/util/Interruption.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
+#include "interpreter/value/Type.h"
 
 AssignCommand::AssignCommand(int line, Expr* left, AssignOp op, Expr* right)
     :Command(line), m_left(left), m_op(op), m_right(right){

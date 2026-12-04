@@ -1,8 +1,8 @@
-#ifndef IF_COMMAND_H
-#define IF_COMMAND_H
+#ifndef MINIPHPI_IF_COMMAND_H
+#define MINIPHPI_IF_COMMAND_H
 
-#include "Command.h"
-#include "../expr/BoolExpr.h"
+#include "interpreter/command/Command.h"
+#include "interpreter/expr/BoolExpr.h"
 
 class IfCommand: public Command{
     public:
@@ -16,4 +16,4 @@ class IfCommand: public Command{
         Command* m_elseCmds;
 };
 
-#endif
+#endif // MINIPHPI_IF_COMMAND_H

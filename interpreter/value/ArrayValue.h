@@ -1,10 +1,11 @@
-#ifndef ARRAY_VALUE_H
-#define ARRAY_VALUE_H
+#ifndef MINIPHPI_ARRAY_VALUE_H
+#define MINIPHPI_ARRAY_VALUE_H
 
 #include <map>
 #include <string>
 
-#include "Value.h"
+#include "interpreter/value/Type.h"
+#include "interpreter/value/Value.h"
 
 class ArrayValue : public Value<std::map<std::string, Type*>> {
     public:
@@ -16,4 +17,4 @@ class ArrayValue : public Value<std::map<std::string, Type*>> {
         std::map<std::string, Type*> m_value;
 };
 
-#endif
+#endif // MINIPHPI_ARRAY_VALUE_H

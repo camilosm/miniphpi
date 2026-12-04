@@ -1,4 +1,12 @@
-#include "EchoCommand.h"
+#include "interpreter/command/EchoCommand.h"
+
+#include <iostream>
+#include <string>
+
+#include "interpreter/value/ArrayValue.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
+#include "interpreter/value/Type.h"
 
 EchoCommand::EchoCommand(int line, Expr* expr):
     Command(line), m_expr(expr){

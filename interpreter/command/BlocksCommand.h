@@ -1,9 +1,9 @@
-#ifndef BLOCKS_COMMAND_H
-#define BLOCKS_COMMAND_H
+#ifndef MINIPHPI_BLOCKS_COMMAND_H
+#define MINIPHPI_BLOCKS_COMMAND_H
 
 #include <list>
 
-#include "Command.h"
+#include "interpreter/command/Command.h"
 
 class BlocksCommand: public Command{
     public:
@@ -18,4 +18,4 @@ class BlocksCommand: public Command{
 
 };
 
-#endif
+#endif // MINIPHPI_BLOCKS_COMMAND_H

@@ -1,8 +1,9 @@
-#include <iostream>
+#include <cstdio>
+#include <string>
 
+#include "interpreter/command/Command.h"
 #include "lexical/LexicalAnalysis.h"
 #include "syntatic/SyntaticAnalysis.h"
-#include "interpreter/command/Command.h"
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {

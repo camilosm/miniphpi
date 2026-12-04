@@ -1,12 +1,8 @@
-#ifndef READ_EXPR_H
-#define READ_EXPR_H
+#ifndef MINIPHPI_READ_EXPR_H
+#define MINIPHPI_READ_EXPR_H
 
-#include <iostream>
-#include <cctype>
-#include <string>
-
-#include "Expr.h"
-#include "../command/EchoCommand.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/value/Type.h"
 
 class ReadExpr: public Expr{
     public:
@@ -20,4 +16,4 @@ class ReadExpr: public Expr{
 
 };
 
-#endif
+#endif // MINIPHPI_READ_EXPR_H

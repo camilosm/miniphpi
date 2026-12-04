@@ -1,5 +1,5 @@
-#ifndef TYPE_H
-#define TYPE_H
+#ifndef MINIPHPI_TYPE_H
+#define MINIPHPI_TYPE_H
 
 class Type {
     public:
@@ -17,4 +17,4 @@ class Type {
         ValueType m_type;
 };
 
-#endif
+#endif // MINIPHPI_TYPE_H

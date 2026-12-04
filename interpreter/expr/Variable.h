@@ -1,11 +1,10 @@
-#ifndef VARIABLE_H
-#define VARIABLE_H
+#ifndef MINIPHPI_VARIABLE_H
+#define MINIPHPI_VARIABLE_H
 
 #include <string>
-#include <map>
 
-#include "../util/Memory.h"
-#include "SetExpr.h"
+#include "interpreter/expr/SetExpr.h"
+#include "interpreter/value/Type.h"
 
 class Variable: public SetExpr{
     public:
@@ -20,4 +19,4 @@ class Variable: public SetExpr{
         const std::string m_name;
 };
 
-#endif
+#endif // MINIPHPI_VARIABLE_H

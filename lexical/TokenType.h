@@ -1,5 +1,5 @@
-#ifndef TOKENTYPE_H
-#define TOKENTYPE_H
+#ifndef MINIPHPI_TOKEN_TYPE_H
+#define MINIPHPI_TOKEN_TYPE_H
 
 #include <string>
 
@@ -179,4 +179,4 @@ inline std::string tt2str(TokenType type) {
     }
 }
 
-#endif
+#endif // MINIPHPI_TOKEN_TYPE_H

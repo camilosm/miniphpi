@@ -1,6 +1,6 @@
-#include "CompositeBoolExpr.h"
+#include "interpreter/expr/CompositeBoolExpr.h"
 
-#include <string>
+#include "interpreter/util/Interruption.h"
 
 CompositeBoolExpr::CompositeBoolExpr(int line, BoolExpr* left, BoolOp op, BoolExpr* right):
     BoolExpr(line), m_left(left), m_op(op), m_right(right){

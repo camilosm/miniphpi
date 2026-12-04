@@ -1,4 +1,4 @@
-#include "NotBoolExpr.h"
+#include "interpreter/expr/NotBoolExpr.h"
 
 NotBoolExpr::NotBoolExpr(int line, BoolExpr* expr):
     BoolExpr(line), m_expr(expr){

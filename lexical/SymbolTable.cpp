@@ -1,4 +1,4 @@
-#include "SymbolTable.h"
+#include "lexical/SymbolTable.h"
 
 SymbolTable::SymbolTable() {
     // SYMBOLS

@@ -1,5 +1,11 @@
-#include "UnaryExpr.h"
+#include "interpreter/expr/UnaryExpr.h"
+
 #include <string>
+
+#include "interpreter/expr/SetExpr.h"
+#include "interpreter/util/Interruption.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
 
 UnaryExpr::UnaryExpr(int line, Expr* expr, UnaryOp op)
     :Expr(line), m_expr(expr), m_op(op){

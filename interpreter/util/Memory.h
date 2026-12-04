@@ -1,11 +1,10 @@
-#ifndef MEMORY_H
-#define MEMORY_H
+#ifndef MINIPHPI_MEMORY_H
+#define MINIPHPI_MEMORY_H
 
 #include <map>
 #include <string>
 
-#include "../value/StringValue.h"
-#include "../value/Type.h"
+#include "interpreter/value/Type.h"
 
 class Memory {
     public:
@@ -17,4 +16,4 @@ class Memory {
 
 };
 
-#endif
+#endif // MINIPHPI_MEMORY_H

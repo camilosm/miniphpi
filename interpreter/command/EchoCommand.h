@@ -1,15 +1,8 @@
-#ifndef ECHO_COMMAND_H
-#define ECHO_COMMAND_H
+#ifndef MINIPHPI_ECHO_COMMAND_H
+#define MINIPHPI_ECHO_COMMAND_H
 
-#include <iostream>
-#include <map>
-#include <iterator>
-
-#include "Command.h"
-#include "../expr/Expr.h"
-#include "../value/IntegerValue.h"
-#include "../value/StringValue.h"
-#include "../value/ArrayValue.h"
+#include "interpreter/command/Command.h"
+#include "interpreter/expr/Expr.h"
 
 class EchoCommand: public Command{
     public:
@@ -22,4 +15,4 @@ class EchoCommand: public Command{
         Expr* m_expr;
 };
 
-#endif
+#endif // MINIPHPI_ECHO_COMMAND_H

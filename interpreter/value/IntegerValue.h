@@ -1,7 +1,7 @@
-#ifndef INTEGER_VALUE_H
-#define INTEGER_VALUE_H
+#ifndef MINIPHPI_INTEGER_VALUE_H
+#define MINIPHPI_INTEGER_VALUE_H
 
-#include "Value.h"
+#include "interpreter/value/Value.h"
 
 class IntegerValue : public Value<int> {
     public:
@@ -13,4 +13,4 @@ class IntegerValue : public Value<int> {
         int m_value;
 };
 
-#endif
+#endif // MINIPHPI_INTEGER_VALUE_H

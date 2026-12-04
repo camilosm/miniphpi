@@ -1,7 +1,12 @@
-#include "ArrayExpr.h"
+#include "interpreter/expr/ArrayExpr.h"
 
-#include <iostream>
+#include <cstdio>
+#include <cstdlib>
+#include <string>
 
+#include "interpreter/value/ArrayValue.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
 
 ArrayExpr::ArrayExpr(int line)
     :Expr(line){

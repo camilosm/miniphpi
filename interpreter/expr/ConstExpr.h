@@ -1,7 +1,8 @@
-#ifndef CONST_EXPR_H
-#define CONST_EXPR_H
+#ifndef MINIPHPI_CONST_EXPR_H
+#define MINIPHPI_CONST_EXPR_H
 
-#include "Expr.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/value/Type.h"
 
 class ConstExpr: public Expr{
     public:
@@ -14,4 +15,4 @@ class ConstExpr: public Expr{
         Type* m_value;
 };
 
-#endif
+#endif // MINIPHPI_CONST_EXPR_H

@@ -1,5 +1,5 @@
-#ifndef COMMAND_H
-#define COMMAND_H
+#ifndef MINIPHPI_COMMAND_H
+#define MINIPHPI_COMMAND_H
 
 class Command {
     public:
@@ -16,4 +16,4 @@ class Command {
 
 };
 
-#endif
+#endif // MINIPHPI_COMMAND_H

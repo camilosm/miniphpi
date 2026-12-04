@@ -1,9 +1,9 @@
-#ifndef LEXEME_H
-#define LEXEME_H
+#ifndef MINIPHPI_LEXEME_H
+#define MINIPHPI_LEXEME_H
 
 #include <string>
 
-#include "TokenType.h"
+#include "lexical/TokenType.h"
 
 struct Lexeme {
     std::string token;
@@ -11,9 +11,9 @@ struct Lexeme {
 
     Lexeme() : token(""), type(TKN_END_OF_FILE) {}
 
-    const std::string str() {
+    std::string str() const {
         return "(\"" + token + "\", " + tt2str(type) + ")";
     }
 };
 
-#endif
+#endif // MINIPHPI_LEXEME_H

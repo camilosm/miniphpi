@@ -1,4 +1,10 @@
-#include "BinaryExpr.h"
+#include "interpreter/expr/BinaryExpr.h"
+
+#include <string>
+
+#include "interpreter/util/Interruption.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
 
 BinaryExpr::BinaryExpr(int line, Expr* left, BinaryOp op, Expr*right)
     :Expr(line), m_left(left), m_op(op), m_right(right){

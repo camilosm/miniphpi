@@ -1,8 +1,8 @@
-#ifndef WHILE_COMMAND_H
-#define WHILE_COMMAND_H
+#ifndef MINIPHPI_WHILE_COMMAND_H
+#define MINIPHPI_WHILE_COMMAND_H
 
-#include "Command.h"
-#include "../expr/BoolExpr.h"
+#include "interpreter/command/Command.h"
+#include "interpreter/expr/BoolExpr.h"
 
 class WhileCommand: public Command{
     public:
@@ -16,4 +16,4 @@ class WhileCommand: public Command{
         Command* m_cmds;
 };
 
-#endif
+#endif // MINIPHPI_WHILE_COMMAND_H

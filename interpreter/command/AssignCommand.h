@@ -1,12 +1,8 @@
-#ifndef ASSIGN_COMMAND_H
-#define ASSIGN_COMMAND_H
+#ifndef MINIPHPI_ASSIGN_COMMAND_H
+#define MINIPHPI_ASSIGN_COMMAND_H
 
-#include "../expr/Variable.h"
-#include "Command.h"
-#include "../expr/Expr.h"
-#include "../expr/Variable.h"
-#include "../value/ArrayValue.h"
-#include "../util/Interruption.h"
+#include "interpreter/command/Command.h"
+#include "interpreter/expr/Expr.h"
 
 class AssignCommand: public Command{
     public:
@@ -30,4 +26,4 @@ class AssignCommand: public Command{
         Expr* m_right;
 };
 
-#endif
+#endif // MINIPHPI_ASSIGN_COMMAND_H

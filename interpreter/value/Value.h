@@ -1,7 +1,7 @@
-#ifndef VALUE_H
-#define VALUE_H
+#ifndef MINIPHPI_VALUE_H
+#define MINIPHPI_VALUE_H
 
-#include "Type.h"
+#include "interpreter/value/Type.h"
 
 template<class T>
 class Value : public Type {
@@ -12,4 +12,4 @@ class Value : public Type {
         Value(Type::ValueType type) : Type(type) {}
 };
 
-#endif
+#endif // MINIPHPI_VALUE_H

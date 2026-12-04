@@ -1,4 +1,12 @@
-#include "ReadExpr.h"
+#include "interpreter/expr/ReadExpr.h"
+
+#include <cctype>
+#include <iostream>
+#include <string>
+
+#include "interpreter/command/EchoCommand.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
 
 ReadExpr::ReadExpr(int line, Expr* msg):Expr(line), m_msg(msg){
 }

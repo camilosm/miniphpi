@@ -1,11 +1,8 @@
-#ifndef BINARY_EXPR_H
-#define BINARY_EXPR_H
+#ifndef MINIPHPI_BINARY_EXPR_H
+#define MINIPHPI_BINARY_EXPR_H
 
-#include "Expr.h"
-#include "../value/IntegerValue.h"
-#include "../value/StringValue.h"
-#include "../value/ArrayValue.h"
-#include "../util/Interruption.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/value/Type.h"
 
 class BinaryExpr: public Expr{
     public:
@@ -26,4 +23,4 @@ class BinaryExpr: public Expr{
         Expr* m_right;
 };
 
-#endif
+#endif // MINIPHPI_BINARY_EXPR_H

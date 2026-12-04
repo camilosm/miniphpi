@@ -1,5 +1,5 @@
-#ifndef INTERRUPTION_H
-#define INTERRUPTION_H
+#ifndef MINIPHPI_INTERRUPTION_H
+#define MINIPHPI_INTERRUPTION_H
 
 #include <cstdlib>
 #include <iomanip>
@@ -13,4 +13,4 @@ class Interruption {
         }
 };
 
-#endif // INTERRUPTION_H
+#endif // MINIPHPI_INTERRUPTION_H

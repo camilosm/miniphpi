@@ -1,8 +1,8 @@
-#ifndef SINGLE_BOOL_H
-#define SINGLE_BOOL_H
+#ifndef MINIPHPI_SINGLE_BOOL_EXPR_H
+#define MINIPHPI_SINGLE_BOOL_EXPR_H
 
-#include "BoolExpr.h"
-#include "../util/Interruption.h"
+#include "interpreter/expr/BoolExpr.h"
+#include "interpreter/expr/Expr.h"
 
 class SingleBoolExpr: public BoolExpr{
     public:
@@ -23,4 +23,4 @@ class SingleBoolExpr: public BoolExpr{
         Expr* m_right;
 };
 
-#endif
+#endif // MINIPHPI_SINGLE_BOOL_EXPR_H

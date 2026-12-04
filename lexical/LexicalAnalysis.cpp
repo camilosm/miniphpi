@@ -1,7 +1,7 @@
-#include "LexicalAnalysis.h"
+#include "lexical/LexicalAnalysis.h"
 
 #include <cctype>
-#include <cstdio>
+#include <string>
 
 LexicalAnalysis::LexicalAnalysis(const char* filename) : m_line(1) {
     m_file = fopen(filename, "r");

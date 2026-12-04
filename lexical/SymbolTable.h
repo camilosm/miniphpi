@@ -1,10 +1,10 @@
-#ifndef SYMBOL_TABLE_H
-#define SYMBOL_TABLE_H
+#ifndef MINIPHPI_SYMBOL_TABLE_H
+#define MINIPHPI_SYMBOL_TABLE_H
 
 #include <map>
 #include <string>
 
-#include "TokenType.h"
+#include "lexical/TokenType.h"
 
 class SymbolTable {
     public:
@@ -17,4 +17,4 @@ class SymbolTable {
         std::map<std::string, TokenType> m_symbol_table;
 };
 
-#endif
+#endif // MINIPHPI_SYMBOL_TABLE_H

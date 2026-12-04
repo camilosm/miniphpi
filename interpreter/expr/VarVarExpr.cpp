@@ -1,5 +1,8 @@
-#include "VarVarExpr.h"
-#include <iostream>
+#include "interpreter/expr/VarVarExpr.h"
+
+#include "interpreter/util/Interruption.h"
+#include "interpreter/util/Memory.h"
+#include "interpreter/value/StringValue.h"
 
 VarVarExpr::VarVarExpr(int line, Expr* varvar)
     :SetExpr(line), m_varvar(varvar){

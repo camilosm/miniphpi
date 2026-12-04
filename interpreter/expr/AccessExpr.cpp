@@ -1,8 +1,10 @@
-#include "AccessExpr.h"
+#include "interpreter/expr/AccessExpr.h"
 
 #include <map>
-#include <iostream>
-#include <string>
+
+#include "interpreter/util/Interruption.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
 
 AccessExpr::AccessExpr(int line, Expr* base, Expr* index)
     :SetExpr(line), m_base(base), m_index(index){

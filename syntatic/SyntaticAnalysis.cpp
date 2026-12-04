@@ -1,8 +1,21 @@
-#include "SyntaticAnalysis.h"
+#include "syntatic/SyntaticAnalysis.h"
 
-#include <iostream>
-#include <iomanip>
 #include <cstdlib>
+#include <iomanip>
+#include <iostream>
+#include <string>
+
+#include "interpreter/expr/AccessExpr.h"
+#include "interpreter/expr/ArrayExpr.h"
+#include "interpreter/expr/BinaryExpr.h"
+#include "interpreter/expr/CompositeBoolExpr.h"
+#include "interpreter/expr/NotBoolExpr.h"
+#include "interpreter/expr/ReadExpr.h"
+#include "interpreter/expr/SingleBoolExpr.h"
+#include "interpreter/expr/UnaryExpr.h"
+#include "interpreter/expr/VarVarExpr.h"
+#include "interpreter/value/IntegerValue.h"
+#include "interpreter/value/StringValue.h"
 
 SyntaticAnalysis::SyntaticAnalysis(LexicalAnalysis& lex)
     : m_lex(lex), m_current(m_lex.nextToken()) {

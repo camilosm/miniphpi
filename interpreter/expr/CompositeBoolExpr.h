@@ -1,8 +1,7 @@
-#ifndef COMPOSITE_BOOL_EXPR_H
-#define COMPOSITE_BOOL_EXPR_H
+#ifndef MINIPHPI_COMPOSITE_BOOL_EXPR_H
+#define MINIPHPI_COMPOSITE_BOOL_EXPR_H
 
-#include "BoolExpr.h"
-#include "../util/Interruption.h"
+#include "interpreter/expr/BoolExpr.h"
 
 class CompositeBoolExpr: public BoolExpr{
     public:
@@ -19,4 +18,4 @@ class CompositeBoolExpr: public BoolExpr{
         BoolExpr* m_right;
 };
 
-#endif
+#endif // MINIPHPI_COMPOSITE_BOOL_EXPR_H

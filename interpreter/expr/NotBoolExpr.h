@@ -1,7 +1,7 @@
-#ifndef NOT_BOOL_EXPR_H
-#define NOT_BOOL_EXPR_H
+#ifndef MINIPHPI_NOT_BOOL_EXPR_H
+#define MINIPHPI_NOT_BOOL_EXPR_H
 
-#include "BoolExpr.h"
+#include "interpreter/expr/BoolExpr.h"
 
 class NotBoolExpr: public BoolExpr{
     public:
@@ -12,4 +12,4 @@ class NotBoolExpr: public BoolExpr{
         BoolExpr* m_expr;
 };
 
-#endif
+#endif // MINIPHPI_NOT_BOOL_EXPR_H

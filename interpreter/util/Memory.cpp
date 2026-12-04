@@ -1,10 +1,6 @@
-#include "Memory.h"
+#include "interpreter/util/Memory.h"
 
-#include <map>
-#include <string>
-
-#include "../value/StringValue.h"
-#include "../value/Type.h"
+#include "interpreter/value/StringValue.h"
 
 std::map<std::string, Type*> Memory::m_memory;
 

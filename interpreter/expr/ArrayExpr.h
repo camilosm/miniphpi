@@ -1,14 +1,10 @@
-#ifndef ARRAY_EXPR_H
-#define ARRAY_EXPR_H
+#ifndef MINIPHPI_ARRAY_EXPR_H
+#define MINIPHPI_ARRAY_EXPR_H
 
 #include <map>
-#include <iterator>
 
-#include "Variable.h" //?
-#include "Expr.h"
-#include "../value/IntegerValue.h"
-#include "../value/StringValue.h"
-#include "../value/ArrayValue.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/value/Type.h"
 
 class ArrayExpr: public Expr{
     public:
@@ -21,5 +17,4 @@ class ArrayExpr: public Expr{
         std::map<Expr*,Expr*> m_array;
 };
 
-
-#endif
+#endif // MINIPHPI_ARRAY_EXPR_H

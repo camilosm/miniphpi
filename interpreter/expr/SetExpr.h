@@ -1,7 +1,8 @@
-#ifndef SET_EXPR_H
-#define SET_EXPR_H
+#ifndef MINIPHPI_SET_EXPR_H
+#define MINIPHPI_SET_EXPR_H
 
-#include "Expr.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/value/Type.h"
 
 class SetExpr: public Expr{
     public:
@@ -14,4 +15,4 @@ class SetExpr: public Expr{
         SetExpr(int line): Expr(line){};
 };
 
-#endif
+#endif // MINIPHPI_SET_EXPR_H

@@ -1,11 +1,9 @@
-#ifndef FOR_EACH_COMMAND_H
-#define FOR_EACH_COMMAND_H
+#ifndef MINIPHPI_FOREACH_COMMAND_H
+#define MINIPHPI_FOREACH_COMMAND_H
 
-#include "Command.h"
-#include "../value/ArrayValue.h"
-#include "../expr/SetExpr.h"
-#include "../expr/Variable.h"
-#include "../util/Interruption.h"
+#include "interpreter/command/Command.h"
+#include "interpreter/expr/Expr.h"
+#include "interpreter/expr/Variable.h"
 
 class ForeachCommand: public Command{
     public:
@@ -19,4 +17,4 @@ class ForeachCommand: public Command{
         Variable* m_value;
 };
 
-#endif
+#endif // MINIPHPI_FOREACH_COMMAND_H

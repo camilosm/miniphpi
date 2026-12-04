@@ -1,11 +1,12 @@
-#ifndef ACCESS_EXPR_H
-#define ACCESS_EXPR_H
+#ifndef MINIPHPI_ACCESS_EXPR_H
+#define MINIPHPI_ACCESS_EXPR_H
 
-#include "SetExpr.h"
-#include "../value/StringValue.h"
-#include "../value/ArrayValue.h"
-#include "../util/Interruption.h"
-#include "../util/Memory.h"
+#include <string>
+
+#include "interpreter/expr/Expr.h"
+#include "interpreter/expr/SetExpr.h"
+#include "interpreter/value/ArrayValue.h"
+#include "interpreter/value/Type.h"
 
 class AccessExpr: public SetExpr{
     public:
@@ -18,4 +19,4 @@ class AccessExpr: public SetExpr{
         Expr* m_index;
 };
 
-#endif
+#endif // MINIPHPI_ACCESS_EXPR_H
