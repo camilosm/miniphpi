@@ -22,6 +22,6 @@ for n in {1..15}; do
             cat ${output}
             echo "--- Executed output ---"
             echo $executed
+            echo ""
     fi
-    echo ""
 done
