@@ -10,8 +10,8 @@ class SymbolTable {
     public:
         SymbolTable();
 
-        bool contains(std::string& token) const;
-        TokenType find(std::string& token);
+        bool contains(const std::string& token) const;
+        TokenType find(const std::string& token) const;
 
     private:
         std::map<std::string, TokenType> m_symbol_table;

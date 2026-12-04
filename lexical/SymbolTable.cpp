@@ -51,10 +51,11 @@ SymbolTable::SymbolTable() {
     m_symbol_table["read"] = TKN_READ;
 }
 
-bool SymbolTable::contains(std::string& token) const {
+bool SymbolTable::contains(const std::string& token) const {
     return m_symbol_table.find(token) != m_symbol_table.end();
 }
 
-TokenType SymbolTable::find(std::string& token) {
-    return this->contains(token) ? m_symbol_table[token] : TKN_INVALID_TOKEN;
+TokenType SymbolTable::find(const std::string& token) const {
+    std::map<std::string, TokenType>::const_iterator it = m_symbol_table.find(token);
+    return it != m_symbol_table.end() ? it->second : TKN_INVALID_TOKEN;
 }
