@@ -240,7 +240,7 @@ BoolExpr* SyntaticAnalysis::procBoolExpr() {
         expr = procCmpExpr();
     if(m_current.type == TKN_AND || m_current.type == TKN_OR) {
         CompositeBoolExpr::BoolOp op;
-        if(m_current.type == TKN_ADD)
+        if(m_current.type == TKN_AND)
             op = CompositeBoolExpr::And;
         else
             op = CompositeBoolExpr::Or;
