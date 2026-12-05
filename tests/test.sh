@@ -1,26 +1,41 @@
 #!/bin/bash
 
-red=`tput setaf 1`
-green=`tput setaf 2`
-reset=`tput sgr0`
+red=$(tput setaf 1)
+green=$(tput setaf 2)
+reset=$(tput sgr0)
 
-cases=()
+debug=false
+if [[ "$1" == "--debug" || "$1" == "-d" ]]; then
+    debug=true
+fi
 
 for n in {1..15}; do
-    source=case${n}-*.mphp;
-    input=case${n}-*.in;
-    output=case${n}-*.out;
+    source=(case${n}-*.mphp)
+    input=(case${n}-*.in)
+    output=(case${n}-*.out)
 
-    executed=$(timeout 5 ../mphpi ${source} < $input 2>/dev/null)
-    diff <(echo "$executed") <(cat ${output}) >/dev/null 2>/dev/null
-    if [ $? -eq 0 ]
-        then
-            cases[$n]="${green}passed${reset}"
-        else
-            cases[$n]="${red}failed${reset}"
+    if [[ ! -e "${source[0]}" || ! -e "${input[0]}" || ! -e "${output[0]}" ]]; then
+        echo "Case $n: missing test files"
+        continue
     fi
-done
 
-for case in "${!cases[@]}"; do
-    printf "%s -> %s\n" "$case" "${cases[$case]}"
+    if $debug; then
+        executed=$(timeout 1 ../mphpi "${source[0]}" < "${input[0]}" 2>&1)
+    else
+        executed=$(timeout 1 ../mphpi "${source[0]}" < "${input[0]}" 2>/dev/null)
+    fi
+
+    if diff <(echo "$executed") "${output[0]}" >/dev/null 2>&1; then
+        echo "Case $n: ${green}passed${reset}"
+    else
+        echo "Case $n: ${red}failed${reset}"
+
+        if $debug; then
+            echo "--- Expected output ---"
+            cat "${output[0]}"
+            echo "--- Executed output ---"
+            echo "$executed"
+            echo ""
+        fi
+    fi
 done

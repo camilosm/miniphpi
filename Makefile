@@ -50,7 +50,7 @@ test: $(TARGET)
 
 debug: $(TARGET)
 	@echo "Debugging:"
-	@(cd tests; ./debug.sh)
+	@(cd tests; ./test.sh --debug)
 	@echo "Done!"
 
 $(TARGET): $(OBJS)
